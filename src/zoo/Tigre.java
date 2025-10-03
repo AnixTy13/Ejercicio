@@ -18,7 +18,7 @@ public class Tigre extends Felino {
 
     @Override
     public String dormir() {
-        return "El Tigre " + especieTigre + " descansa entre la vegetación de " + getHabitat();
+        return "El Tigre " + especieTigre + " descansa entre la vegetacion de " + getHabitat();
     }
 
     @Override

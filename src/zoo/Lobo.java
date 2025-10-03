@@ -31,6 +31,6 @@ public class Lobo extends Canino {
 
     @Override
     public String comunicarse() {
-        return "El Lobo aúlla para comunicarse con su manada.";
+        return "El Lobo aulla para comunicarse con su manada.";
     }
 }

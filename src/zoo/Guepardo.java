@@ -24,6 +24,6 @@ public class Guepardo extends Felino {
 
     @Override
     public String comunicarse() {
-        return "El Guepardo emite gruñidos y maullidos suaves para comunicarse.";
+        return "El Guepardo emite grunidos y maullidos suaves para comunicarse.";
     }
 }

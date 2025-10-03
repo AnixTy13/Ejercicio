@@ -16,21 +16,21 @@ public class Leon extends Felino {
 
     @Override
     public String comer() {
-        return "El León caza junto a su grupo de " + numManada + " individuos en " + getHabitat();
+        return "El Leon caza junto a su grupo de " + numManada + " individuos en " + getHabitat();
     }
 
     @Override
     public String dormir() {
-        return "El León duerme bajo los árboles en " + getHabitat();
+        return "El Leon duerme bajo los arboles en " + getHabitat();
     }
 
     @Override
     public String correr() {
-        return "El León corre a una velocidad de " + getVelocidad() + " km/h para atrapar presas.";
+        return "El Leon corre a una velocidad de " + getVelocidad() + " km/h para atrapar presas.";
     }
 
     @Override
     public String comunicarse() {
-        return "El León ruge con una potencia de " + potenciaRugido + " decibelios.";
+        return "El Leon ruge con una potencia de " + potenciaRugido + " decibelios.";
     }
 }
